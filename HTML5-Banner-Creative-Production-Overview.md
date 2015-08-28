@@ -1,5 +1,4 @@
-# HTML5 Banner Creative/Production Overview
-> This document outlines some the of gotchas that have been presented thus far in regards to designing and developing HTML5 banner ads.
+This document outlines some the of gotchas that have been presented thus far in regards to designing and developing HTML5 banner ads.
 
 ## LCD File Size Limits
 - Max zip file size: 300k (CSS, HTML and Javascript libraries = ~100k)
